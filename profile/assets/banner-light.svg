@@ -1,0 +1,78 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bud Tech — World-class technology, with domestic peace of mind.">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect width="1200" height="320" rx="16"/>
+    </clipPath>
+    <radialGradient id="blob-blue-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 48) scale(360 280)">
+      <stop offset="0%" stop-color="#006CFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#006CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob-mint-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 270) scale(300 220)">
+      <stop offset="0%" stop-color="#6DFAD0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6DFAD0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#006CFF"/>
+      <stop offset="55%" stop-color="#6DFAD0"/>
+      <stop offset="100%" stop-color="#6DFAD0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dot-grid-light" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#0E0E10" fill-opacity="0.08"/>
+    </pattern>
+    <mask id="logo-mask-light" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="31" y="138" width="274" height="252">
+      <rect width="308.424" height="153.229" rx="76.6143" transform="matrix(0.772941 0.634478 0.634478 -0.772941 0 225.318)" fill="#8EC21F"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base Surface -->
+    <rect width="1200" height="320" fill="#FFFFFF"/>
+
+    <!-- Subtle Architectural Dot Grid (Right) -->
+    <rect x="780" y="24" width="384" height="272" fill="url(#dot-grid-light)"/>
+
+    <!-- Ambient Brand Blobs -->
+    <rect width="1200" height="320" fill="url(#blob-blue-light)"/>
+    <rect width="1200" height="320" fill="url(#blob-mint-light)"/>
+
+    <!-- Official Bud Tech Logo (Light Mode Wordmark: #0E0E10) -->
+    <g transform="translate(64, 48) scale(0.135)">
+      <path d="M651.9 212.537C667.838 215.497 680.702 221.303 690.493 229.955C700.511 238.379 705.52 251.357 705.52 268.889C705.52 293.706 696.64 311.352 678.881 321.825C661.121 332.299 636.418 337.536 604.77 337.536H531V101.199H595.548C627.879 101.199 652.583 105.981 669.659 115.543C686.736 125.106 695.274 140.475 695.274 161.649C695.274 175.538 691.062 186.809 682.637 195.461C674.441 203.885 664.195 209.577 651.9 212.537ZM581.204 137.401V197.168H605.794C618.089 197.168 627.538 194.664 634.141 189.655C640.744 184.418 644.045 176.563 644.045 166.089C644.045 155.616 640.516 148.216 633.458 143.89C626.4 139.564 615.357 137.401 600.33 137.401H581.204ZM605.111 300.309C620.821 300.309 632.775 298.032 640.971 293.479C649.168 288.697 653.266 279.818 653.266 266.84C653.266 243.16 638.694 231.321 609.551 231.321H581.204V300.309H605.111Z" fill="#0E0E10"/>
+      <path d="M874.655 337.536H832.647L830.257 313.287C823.881 323.305 816.14 330.819 807.033 335.828C797.925 340.609 787.338 343 775.271 343C758.878 343 746.355 338.105 737.703 328.314C729.051 318.296 724.725 304.408 724.725 286.648V156.527H773.222V280.501C773.222 290.063 774.816 296.894 778.003 300.992C781.191 304.863 786.2 306.798 793.03 306.798C806.008 306.798 817.051 298.943 826.158 283.233V156.527H874.655V337.536Z" fill="#0E0E10"/>
+      <path d="M1065.64 84.4644V337.536H1022.95L1020.22 315.336C1007.47 333.779 990.165 343 968.308 343C945.995 343 928.918 334.462 917.079 317.386C905.467 300.082 899.661 276.63 899.661 247.031C899.661 228.361 902.621 211.854 908.541 197.51C914.688 182.938 923.34 171.554 934.497 163.357C945.653 155.16 958.517 151.062 973.089 151.062C989.938 151.062 1004.62 157.096 1017.15 169.163V79L1065.64 84.4644ZM982.652 306.798C989.71 306.798 995.971 305.091 1001.44 301.675C1006.9 298.032 1012.14 292.454 1017.15 284.941V203.999C1012.36 198.307 1007.47 194.094 1002.46 191.362C997.679 188.402 992.101 186.922 985.725 186.922C974.569 186.922 965.803 191.818 959.428 201.608C953.28 211.398 950.207 226.539 950.207 247.031C950.207 268.661 952.939 284.03 958.403 293.137C964.095 302.245 972.178 306.798 982.652 306.798Z" fill="#0E0E10"/>
+      <path d="M1327.17 101.199L1321.71 140.475H1261.94V337.536H1211.74V140.475H1148.9V101.199H1327.17Z" fill="#0E0E10"/>
+      <path d="M1472.49 242.933C1472.49 245.21 1472.15 251.471 1471.47 261.717H1358.42C1360.01 278.11 1364.45 289.722 1371.74 296.552C1379.03 303.383 1388.93 306.798 1401.45 306.798C1409.19 306.798 1416.48 305.546 1423.31 303.041C1430.14 300.537 1437.54 296.552 1445.51 291.088L1465.66 318.41C1445.4 334.803 1422.51 343 1397.01 343C1368.55 343 1346.69 334.462 1331.44 317.386C1316.19 300.309 1308.56 277.199 1308.56 248.056C1308.56 229.613 1311.75 213.106 1318.12 198.534C1324.72 183.735 1334.17 172.123 1346.47 163.699C1358.99 155.274 1373.79 151.062 1390.87 151.062C1416.59 151.062 1436.63 159.145 1450.97 175.31C1465.32 191.476 1472.49 214.017 1472.49 242.933ZM1424.34 229.272C1424.34 199.217 1413.52 184.19 1391.89 184.19C1381.87 184.19 1374.02 187.947 1368.32 195.461C1362.86 202.746 1359.56 214.7 1358.42 231.321H1424.34V229.272Z" fill="#0E0E10"/>
+      <path d="M1569.41 151.062C1581.48 151.062 1592.29 152.884 1601.85 156.527C1611.64 159.942 1620.87 165.406 1629.52 172.92L1608.34 201.608C1602.42 197.054 1596.62 193.753 1590.93 191.704C1585.46 189.655 1579.43 188.63 1572.82 188.63C1547.1 188.63 1534.23 208.439 1534.23 248.056C1534.23 268.092 1537.53 282.436 1544.14 291.088C1550.74 299.74 1560.19 304.066 1572.48 304.066C1578.86 304.066 1584.66 303.155 1589.9 301.334C1595.14 299.285 1601.28 295.983 1608.34 291.43L1629.52 321.825C1612.21 335.942 1592.4 343 1570.09 343C1552.33 343 1536.85 339.129 1523.64 331.388C1510.67 323.647 1500.65 312.718 1493.59 298.602C1486.53 284.257 1483 267.523 1483 248.397C1483 229.272 1486.53 212.423 1493.59 197.851C1500.65 183.052 1510.67 171.554 1523.64 163.357C1536.85 155.16 1552.1 151.062 1569.41 151.062Z" fill="#0E0E10"/>
+      <path d="M1744.45 151.062C1760.16 151.062 1772.46 155.957 1781.34 165.748C1790.45 175.31 1795 188.63 1795 205.706V337.536H1746.5V213.903C1746.5 204.113 1744.8 197.282 1741.38 193.411C1737.97 189.313 1733.07 187.264 1726.69 187.264C1713.94 187.264 1702.33 195.574 1691.86 212.195V337.536H1643.36V84.4644L1691.86 79.3415V177.018C1699.15 168.366 1707 161.877 1715.42 157.551C1724.08 153.225 1733.75 151.062 1744.45 151.062Z" fill="#0E0E10"/>
+      <rect x="120.287" y="302.551" width="334.662" height="153.229" rx="76.6143" transform="rotate(-39.3813 120.287 302.551)" fill="#26A7E1"/>
+      <rect width="308.424" height="153.229" rx="76.6143" transform="matrix(0.772941 0.634478 0.634478 -0.772941 0 225.318)" fill="#8EC21F"/>
+      <g mask="url(#logo-mask-light)">
+        <rect x="120.287" y="302.551" width="334.662" height="153.229" rx="76.6143" transform="rotate(-39.3813 120.287 302.551)" fill="#3167B1"/>
+      </g>
+      <circle cx="229.342" cy="76.4473" r="76.4473" fill="#088E87"/>
+    </g>
+
+    <!-- Editorial Headline & Subtitle -->
+    <text x="64" y="168" fill="#0E0E10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4">
+      World-class technology, with domestic peace of mind.
+    </text>
+    <text x="64" y="204" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+      Software Engineering Studio  ·  Next.js &amp; Go  ·  Web, Cloud &amp; Security
+    </text>
+
+    <!-- Bottom Metadata Row -->
+    <line x1="64" y1="238" x2="1136" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="64" y="272" fill="#006CFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">
+      TOKYO  ·  SUWA, NAGANO  ·  INDONESIA
+    </text>
+    <text x="1136" y="272" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">
+      budtech.jp
+    </text>
+
+    <!-- Brand Bottom Gradient Bar -->
+    <rect x="0" y="316" width="1200" height="4" fill="url(#accent-bar-light)"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" stroke="#E2E8F0"/>
+</svg>
